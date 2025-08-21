@@ -1,0 +1,134 @@
+.mainbtn1, .mainbtn2, .mainbtn3 {
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 3px solid white;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.mainbtn1:hover, .mainbtn2:hover, .mainbtn3:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+}
+
+.mainbtni {
+    height: 50px;
+    width: 50px;
+    pointer-events: none;
+}
+
+p {
+    color: white;
+    margin: 8px 0;
+}
+
+body {
+    background-color: rgb(25, 25, 25);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading {
+    font-size: 30px;
+    margin: 30px 0px;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px black;
+}
+
+.result {
+    font-size: 25px;
+    margin: 50px 0px 25px;
+    font-weight: 700;
+    color: #00ff99;
+}
+
+.choices {
+    margin-bottom: 65px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.resetbtn {
+    font-size: 15px;
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.resetbtn:hover {
+    background-color: #e0e0e0;
+}
+
+.apb {
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.apb:hover {
+    background-color: #e0e0e0;
+}
+
+.rsd {
+    position: fixed; /* change from absolute to fixed */
+    top: 50%;
+    left: 170px;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    color: black;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    z-index: 500;
+}
+
+.bgi {
+    position: fixed; /* match with .rsd */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.6;
+    background-size: cover;
+    z-index: 400;
+}
+
+
+.rst {
+    z-index: 500;
+    color: black;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.body {
+    position: relative;
+}
+
+.yesbtn,.nobtn{
+    padding:5px  10px ;
+    border: none;
+    border-radius: 4px;
+}
+.yesbtn{
+    background-color: #00ff99;
+}
+.nobtn{
+    background-color: rgb(236, 38, 78);
+}
+.rb{
+    margin-left: 10px;
+}
