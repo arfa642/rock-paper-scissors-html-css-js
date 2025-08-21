@@ -1,0 +1,1 @@
+Developed an interactive Rock-Paper-Scissors game using HTML, CSS, and JavaScript with an image-based UI. Added modular game logic, keyboard shortcuts (r, p, s), and auto-play mode. Implemented localStorage for persistent score tracking and responsive button animations, ensuring a fun and engaging experience.
